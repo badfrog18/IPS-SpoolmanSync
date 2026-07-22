@@ -4,6 +4,8 @@ Filamentverbrauch der **Creality K2 / K2 Pro (mit CFS)** direkt nach **[Spoolman
 
 Das Modul pollt den WebSocket des Druckers (nur lesende `get`-Requests, keine Firmware-Eingriffe), ermittelt den Verbrauchszuwachs pro aktivem CFS-Slot und bucht ihn inkrementell nach Spoolman. Dazu gibt es ein Web-Dashboard mit Druckerstatus, Live-Kamera und Slot-Verwaltung.
 
+![SpoolmanSync Web-Dashboard](docs/screenshot-dashboard.png)
+
 ## Funktionen
 
 - **Verbrauchsbuchung**: Liest `usedMaterialLength` (echte Extrusion inkl. Start-Spülung) vom K2-WebSocket (`ws://<drucker>:9999`) und bucht das Delta per `PUT /api/v1/spool/{id}/use` nach Spoolman. Spoolman rechnet mm → Gramm über die Filamentdichte.
