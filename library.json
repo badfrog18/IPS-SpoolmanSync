@@ -1,0 +1,11 @@
+{
+    "id": "{0BE80221-714A-46EC-9559-55D27896AF17}",
+    "author": "badfrog18",
+    "name": "SpoolmanSync",
+    "title": "SpoolmanSync für Creality K2",
+    "description": "Bucht den Filamentverbrauch der Creality K2 / K2 Pro (CFS) direkt nach Spoolman – ohne Home Assistant. Inklusive Web-Dashboard mit Druckerstatus, Live-Kamera und Slot-Verwaltung.",
+    "url": "https://github.com/badfrog18/IPS-SpoolmanSync",
+    "version": "1.0",
+    "build": 1,
+    "date": 0
+}

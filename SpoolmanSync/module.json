@@ -1,0 +1,14 @@
+{
+    "id": "{665093DA-A866-45F0-A1AA-469641053DFD}",
+    "name": "SpoolmanSync",
+    "type": 3,
+    "vendor": "",
+    "aliases": [
+        "SpoolmanSync K2",
+        "Spoolman Creality K2"
+    ],
+    "parentRequirements": [],
+    "childRequirements": [],
+    "implemented": [],
+    "prefix": "SPSYNC"
+}

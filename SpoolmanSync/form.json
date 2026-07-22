@@ -1,0 +1,37 @@
+{
+    "elements": [
+        {
+            "type": "ExpansionPanel",
+            "caption": "Verbindung",
+            "items": [
+                { "type": "ValidationTextBox", "name": "PrinterIP", "caption": "Drucker-IP (Creality K2 / K2 Pro)" },
+                { "type": "NumberSpinner", "name": "WSPort", "caption": "WebSocket-Port", "minimum": 1, "maximum": 65535 },
+                { "type": "ValidationTextBox", "name": "SpoolmanURL", "caption": "Spoolman-URL (z.B. http://192.168.1.101:8000)" },
+                { "type": "NumberSpinner", "name": "PollInterval", "caption": "Abfrage-Intervall (Sekunden)", "minimum": 10, "maximum": 3600, "suffix": " s" }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Buchung",
+            "items": [
+                { "type": "NumberSpinner", "name": "MinMM", "caption": "Mindest-Delta pro Buchung", "digits": 1, "suffix": " mm" },
+                { "type": "NumberSpinner", "name": "FreshMaxMM", "caption": "Schwelle 'mitten im Druck aufgesetzt'", "digits": 0, "suffix": " mm" }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Dashboard",
+            "items": [
+                { "type": "NumberSpinner", "name": "LowG", "caption": "Warnung 'wenig Rest' unter", "suffix": " g" },
+                { "type": "NumberSpinner", "name": "CritG", "caption": "Warnung 'fast leer' unter", "suffix": " g" },
+                { "type": "NumberSpinner", "name": "UIRefresh", "caption": "UI-Aktualisierung", "minimum": 5, "maximum": 300, "suffix": " s" }
+            ]
+        },
+        { "type": "Label", "caption": "Web-Dashboard: http://<IPS-IP>:3777%HOOK%" },
+        { "type": "Label", "caption": "Wichtig: 'Buchung aktiv (LIVE)' erst einschalten, wenn keine andere Anbindung (z.B. Home Assistant SpoolmanSync) mehr bucht - sonst Doppelabzug!" }
+    ],
+    "actions": [
+        { "type": "Button", "caption": "Jetzt abfragen", "onClick": "SPSYNC_Poll($id);" }
+    ],
+    "status": []
+}
